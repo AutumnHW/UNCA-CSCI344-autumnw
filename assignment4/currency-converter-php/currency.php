@@ -50,7 +50,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
          ) . " " .
          htmlspecialchars($to) . "</p>";
 
-    echo '<br><a href="currency.html">Return to Currency Converter</a>';
+    echo '<br><a href="index.html">Return to Currency Converter</a>';
 
 } else {
 
